@@ -66,6 +66,3 @@ Soy **Desarrollador Full Stack** con más de un año y medio de experiencia prá
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pedro-vigil-1197452a2)
 [![Email](https://img.shields.io/badge/Email-pedrovigil.dev@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pedrovigil.dev@gmail.com)
 [![Enterprise Projects](https://img.shields.io/badge/Enterprise_Projects-cadmia.org-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://cadmia.org)
-```[cite: 28, 30, 31]
-
-Los enlaces de navegación arriba permiten saltar directamente a inglés o español en GitHub, y el stack junto con los botones de contacto quedan compartidos al final para no duplicar badges innecesariamente.
